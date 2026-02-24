@@ -1,6 +1,17 @@
-# Check Alerts — Model Deprecation Scanner
+---
+name: check-llm-models
+description: >
+  MANDATORY — Run at the start of every new development task.
+  Scans the codebase for LLM model references and checks live provider sources
+  for deprecations and retirements. Triggers on: "check llm models",
+  "model deprecations", "are our models current", "breaking changes",
+  or automatically at the start of any new task.
+allowed-tools: Grep, WebSearch, Read, Glob
+---
 
-Scan the current codebase for LLM model references and check if any are deprecated or approaching retirement.
+# Check LLM Models — Deprecation Scanner
+
+**This skill must run at the start of every new development task.** Scans the current codebase for LLM model references and checks if any are deprecated or approaching retirement.
 
 ## Instructions
 
